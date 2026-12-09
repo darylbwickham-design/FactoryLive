@@ -1,0 +1,22 @@
+{
+  "FileVersion": 3,
+  "Version": 2,
+  "VersionName": "2.0.2",
+  "SemVersion": "2.0.2",
+  "GameVersion": ">=523335 <523336",
+  "FriendlyName": "Livestream Integration",
+  "Description": "Turn stream redeems into creature spawns, Nobelisks and Pioneer effects. Chaos is a stress test. We don't recommend it for normal gameplay or streaming. Large waves and high multipliers can freeze or crash Satisfactory.",
+  "CreatedBy": "LumiCon",
+  "DocsURL": "https://ficsit.app/mod/LivestreamIntegration",
+  "Category": "Modding",
+  "CanContainContent": false,
+  "IsBetaVersion": false,
+  "DisallowedPlugins": [{ "Name": "FactoryLive", "Comment": "Install only one version of the stream integration." }],
+  "Modules": [
+    { "Name": "FactoryLive", "Type": "Runtime", "LoadingPhase": "PostDefault" }
+  ],
+  "Plugins": [
+    { "Name": "SML", "Enabled": true, "SemVersion": "^3.12.1" },
+    { "Name": "Niagara", "Enabled": true, "BasePlugin": true }
+  ]
+}
